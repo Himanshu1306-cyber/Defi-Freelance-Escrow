@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "love",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/myconta.sol": "shru"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/myconta.sol": {
+			"keccak256": "0x4a6c79a0d0cf52306bf70e0f8a4d19ea2a8df4bcb86dfd0b188fb15540e74ca2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d95d3b31b5c10dd89c602e922ca2df5bc836757cdc0bdd0f3a0cb1967f22e45a",
+				"dweb:/ipfs/QmazR51uRsrNoJuJe7hQUncnwGA2htZaD2uAAxd1Fqu2D7"
+			]
+		}
+	},
+	"version": 1
+}

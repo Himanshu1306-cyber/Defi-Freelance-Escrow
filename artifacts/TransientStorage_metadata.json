@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "test",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "val",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "s",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/myconta.sol": "TransientStorage"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/myconta.sol": {
+			"keccak256": "0x8474ee5903d5ab5493170f1c2adab4ad47ca61d5e10b4bd8dc0e73b0e4b6d65b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://39f0c2a8460d150e8701d098ef2e22eee88ebc1f072c61f03b30e173962f0f65",
+				"dweb:/ipfs/QmSGjbpgm7QgYw2QKjK5s1oETRg8bbJb5C4neTnUU4yCHn"
+			]
+		}
+	},
+	"version": 1
+}

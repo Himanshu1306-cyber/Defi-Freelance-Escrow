@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "lab",
+						"type": "string"
+					}
+				],
+				"name": "him",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "get",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/myconta.sol": "grandp"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/myconta.sol": {
+			"keccak256": "0x621860d4ccd5e72f0f446fa3ac995163a6006d30f85c9f9e7c8796640181a372",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3968a765e1ad3dc79dec58cf025758a4990ca3a2b5dfe41cbba808e345fb7b78",
+				"dweb:/ipfs/QmbBXwkfjQNcBVHmT4McVGYxtMS1686CetUxFa68AHZ6k7"
+			]
+		}
+	},
+	"version": 1
+}

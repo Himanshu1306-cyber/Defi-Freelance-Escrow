@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "get",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/myconta.sol": "reentrancy"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/myconta.sol": {
+			"keccak256": "0xa6fa48fd17bdef3fe50fd61b0bd2694eb45c3c5f040a2ae8e3e61ed8291b93ce",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://91e52b867d17e6f311c5afac4d2b7ca8500664385ab0c4ce905d32222aed4ea6",
+				"dweb:/ipfs/QmcS4zgjP8CpSn37nWYTToVEBxDTuC4i42XqHT79X9jsui"
+			]
+		}
+	},
+	"version": 1
+}

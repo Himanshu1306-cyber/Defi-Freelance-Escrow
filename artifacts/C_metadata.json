@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "foo",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/myconta.sol": "C"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/myconta.sol": {
+			"keccak256": "0xebcafe7dc0e4af67d4510e093b3657039f720bc33d686be764e1b7584bed27dc",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://35049cc31b60fbb3668c00cb0f2fdc8b5bd3607fcf31781774507f22bc8289e7",
+				"dweb:/ipfs/QmWmoZUwxjuVEzXS7yWe7TthhYeKHvi48tXigqTeUwgM34"
+			]
+		}
+	},
+	"version": 1
+}
