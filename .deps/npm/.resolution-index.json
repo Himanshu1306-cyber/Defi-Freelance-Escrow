@@ -15,11 +15,27 @@
       }
     }
   },
+  "contracts/interface.sol": {
+    "__sources__": {
+      "contracts/interface.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.26;\n\ncontract hashie{\n  function get(address add,uint256 x)public pure returns(bytes4){\n\n  }\n  function getauto()public pure returns(bytes4){\n    return this.get.selector;\n  }\n  function getmanual(address add,uint256 x)public pure returns(bytes4){\n    bytes32 fullhash=keccak256(\"get(address,uint256)\");\n    return bytes4(fullhash);\n  }\n \n}",
+        "file": "contracts/interface.sol"
+      }
+    }
+  },
   "contracts/freelance.sol": {
     "__sources__": {
       "contracts/freelance.sol": {
         "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.26;\n\ncontract freelance{\n    enum status{\n        Jobcreated,\n        accepted,\n        inProgress,\n        completed,\n        disputed, \n        resolved\n    }\n    struct Job{\n        uint256 jobid;\n        address payable client;\n        address payable freelancer;\n        address payable arbiter;\n        uint amount;\n        string description;\n        status currentstatus;\n    }\n    Job[] public boj;\n    uint256 public jid;\n    mapping  (uint256  => Job) public jobs;\n    function createjob(address payable add,string memory str) public payable {\n        require(msg.value>0,\"you have to pay some amount\");\n        \n       boj.push(Job(jid,payable (msg.sender),payable(0),add,msg.value,str,status.Jobcreated));\n        jid++;\n\n    } \n    function acceptjob(uint256 index) public {\n        require(msg.sender!=boj[index].client,\"you are not allowed to accept the job\");\n        require(boj[index].currentstatus==status.Jobcreated,\"job is not available\");\n        boj[index].freelancer=payable(msg.sender);\n        boj[index].currentstatus=status.accepted;\n       \n        \n    }\n    function start(uint256 index) public {\n        require(msg.sender==boj[index].freelancer,\"you are not allowed to start the job\");\n        require(boj[index].currentstatus==status.accepted,\"job is not accepted\");\n        boj[index].currentstatus=status.inProgress;\n    }\n    function complete(uint256 index) public {\n        require(msg.sender==boj[index].freelancer,\"you are not allowed to complete the job\");\n        \n        require(boj[index].currentstatus==status.inProgress,\"you have no authority to complete\");\n        boj[index].currentstatus=status.completed;\n        boj[index].freelancer.transfer(boj[index].amount);\n    }\n    function dispute(uint256 index) public{\n        require(msg.sender== boj[index].client || msg.sender== boj[index].freelancer,\"you are able to raise any dispute on this job\");\n        require(boj[index].currentstatus==status.inProgress,\"job has no authority to raise a dispute yet\");\n        boj[index].currentstatus=status.disputed;\n    }\n    function resolve(uint256 index,uint256 winnum)public{\n        require(boj[index].currentstatus==status.disputed,\"job is not disputed yet\");\n        require(msg.sender==boj[index].arbiter,\"you are not allowed to resolve this dispute\");\n        if(winnum==1){\n            boj[index].client.transfer(boj[index].amount);\n        }\n        else if(winnum==2){\n            boj[index].freelancer.transfer(boj[index].amount);\n        }\n        else {\n            revert(\"Invalid choice! Use 1 for Client, 2 for Freelancer\"); // Sahi tarika\n        }\n         boj[index].currentstatus=status.resolved;\n    }\n   \n}",
         "file": "contracts/freelance.sol"
+      }
+    }
+  },
+  "contracts/flipkart.sol": {
+    "__sources__": {
+      "contracts/flipkart.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.26;\n\ncontract creatingseller{\n    string public name;\n   \n    constructor(string memory _name){\n       name=_name;\n    }\n     address public add;\n    string public bio;\n    \n    function profile(address _add,string memory _bio)public{\n        add=_add;\n        bio=_bio;\n        \n    }\n\n}\ncontract flipkart{\n    struct allseller{\n     address addseller;\n    string nname;\n    }\n    allseller[] public sell;\n   \n    function newseller(string memory _nname)public {\n   \n        creatingseller sold= new creatingseller(_nname);\n        sell.push(allseller(address(sold),_nname));\n       \n       \n    }\n    function getallseller()public view returns(allseller[] memory){\n       return sell;\n    }\n}",
+        "file": "contracts/flipkart.sol"
       }
     }
   }

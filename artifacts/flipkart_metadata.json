@@ -1,0 +1,108 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getallseller",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "address",
+								"name": "addseller",
+								"type": "address"
+							},
+							{
+								"internalType": "string",
+								"name": "nname",
+								"type": "string"
+							}
+						],
+						"internalType": "struct flipkart.allseller[]",
+						"name": "",
+						"type": "tuple[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nname",
+						"type": "string"
+					}
+				],
+				"name": "newseller",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "sell",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "addseller",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "nname",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/flipkart.sol": "flipkart"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/flipkart.sol": {
+			"keccak256": "0x9c314bcd5869c26f0f7d89931245c3026806ba39de204b8295410086788e5f67",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7c925dc7fa0af773de01aeab8eb962841710b01bcc1156c276a89b6ae044de08",
+				"dweb:/ipfs/QmR28yq4SE9hgAzhWQ5b97C132PNgNdKo5ez62HNAHZSdm"
+			]
+		}
+	},
+	"version": 1
+}
